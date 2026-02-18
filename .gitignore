@@ -1,0 +1,33 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+.venv
+
+# Node
+node_modules/
+.next/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Database & Uploads
+chroma_db/
+uploads/
+*.db
+*.sqlite
+
+# OS
+.DS_Store
+
+# Temporary Debug Files
+debug_*.py
+debug_*.txt
+temp_*.txt
+openai_proxy.py
+setup_exam.py
+test_*.py
+test_*.js
+check_models.py

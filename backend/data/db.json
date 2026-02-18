@@ -1,0 +1,160 @@
+{
+  "exams": [
+    {
+      "id": "262fd66f-2822-4cdd-8a50-4ded81804caf",
+      "title": "English Periodic test",
+      "subject": "English",
+      "teacher_id": "teacher-1",
+      "created_at": "2026-02-17 23:41:15.163795",
+      "textbook_path": null,
+      "question_paper_path": null,
+      "questions": [],
+      "strictness": "easy"
+    },
+    {
+      "id": "ff8c4a5d-800e-4725-9d6f-8f9e5c805f3b",
+      "title": "English Periodic test",
+      "subject": "English",
+      "teacher_id": "teacher-1",
+      "created_at": "2026-02-17 23:49:08.866457",
+      "textbook_path": "uploads/ff8c4a5d-800e-4725-9d6f-8f9e5c805f3b_New Gul Mohar_Class 7_OBS.pdf",
+      "question_paper_path": null,
+      "questions": [],
+      "strictness": "easy"
+    },
+    {
+      "id": "c90212bb-1d3b-4245-848d-5824e25ebb2c",
+      "title": "English Periodic test",
+      "subject": "English",
+      "teacher_id": "teacher-1",
+      "created_at": "2026-02-17 23:57:23.926053",
+      "textbook_path": null,
+      "question_paper_path": null,
+      "questions": [],
+      "strictness": "easy"
+    },
+    {
+      "id": "9dcd21cc-39d4-4ffa-9e5d-d534e79441a2",
+      "title": "English Periodic test",
+      "subject": "English",
+      "teacher_id": "teacher-1",
+      "created_at": "2026-02-18 00:10:15.148488",
+      "textbook_path": null,
+      "question_paper_path": null,
+      "questions": [],
+      "strictness": "easy"
+    }
+  ],
+  "submissions": [
+    {
+      "id": "659bff72-3d72-466c-938f-525281e9dc98",
+      "exam_id": "ff8c4a5d-800e-4725-9d6f-8f9e5c805f3b",
+      "student_id": "STU-001",
+      "student_name": "John Doe",
+      "file_path": "uploads/ff8c4a5d-800e-4725-9d6f-8f9e5c805f3b_STU-001_English - Periodic Test - Term 1 - Answer Sheet.pdf",
+      "submitted_at": "2026-02-17 23:49:08.867274",
+      "status": "graded",
+      "result": {
+        "total_score": 8.5,
+        "max_score": 10.0,
+        "question_feedback": [
+          {
+            "question_id": "1",
+            "score": 8.5,
+            "max_marks": 10.0,
+            "feedback_text": "This is a Mock Grading Result because no API Key was found. The student answered well but missed specific scientific terms related to the concept.",
+            "missing_concepts": [
+              "Scientific Terminology",
+              "Detailed Examples"
+            ],
+            "improvement_suggestion": "Include more specific examples from the text."
+          }
+        ],
+        "overall_feedback": "This is a Mock Grading Result because no API Key was found. The student answered well but missed specific scientific terms related to the concept."
+      }
+    },
+    {
+      "id": "e0dd7b0b-2f04-435e-a433-6c2731cc412d",
+      "exam_id": "9dcd21cc-39d4-4ffa-9e5d-d534e79441a2",
+      "student_id": "STU-003",
+      "student_name": "Barath",
+      "file_path": "uploads/9dcd21cc-39d4-4ffa-9e5d-d534e79441a2_STU-003_English - Periodic Test - Term 1 - Answer Sheet.pdf",
+      "submitted_at": "2026-02-18 00:26:40.086711",
+      "status": "graded",
+      "result": {
+        "total_score": 0.0,
+        "max_score": 10.0,
+        "question_feedback": [
+          {
+            "question_id": "[SCANNED PDF SUPPORT...",
+            "score": 0.0,
+            "max_marks": 10.0,
+            "feedback_text": "The student's answer is irrelevant to the question or context, as no actual answer was provided.",
+            "missing_concepts": [
+              "Relevant answer",
+              "Contextual understanding"
+            ],
+            "improvement_suggestion": "The student should provide a clear and relevant answer that addresses the question and demonstrates understanding of the context."
+          }
+        ],
+        "overall_feedback": "The student's answer is irrelevant to the question or context, as no actual answer was provided."
+      }
+    },
+    {
+      "id": "a9515f9b-e26c-4ae1-a1b6-cef6a01bd5a4",
+      "exam_id": "9dcd21cc-39d4-4ffa-9e5d-d534e79441a2",
+      "student_id": "STU-003",
+      "student_name": "Barath",
+      "file_path": "uploads/9dcd21cc-39d4-4ffa-9e5d-d534e79441a2_STU-003_English - Periodic Test - Term 1 - Answer Sheet.pdf",
+      "submitted_at": "2026-02-18 00:27:49.691625",
+      "status": "graded",
+      "result": {
+        "total_score": 0.0,
+        "max_score": 10.0,
+        "question_feedback": [
+          {
+            "question_id": "[SCANNED PDF SUPPORT...",
+            "score": 0.0,
+            "max_marks": 10.0,
+            "feedback_text": "The student's answer is irrelevant to the question or context, as no actual answer was provided.",
+            "missing_concepts": [
+              "Relevant answer",
+              "Contextual understanding"
+            ],
+            "improvement_suggestion": "The student should provide a clear and relevant answer that demonstrates understanding of the context and question being asked."
+          }
+        ],
+        "overall_feedback": "The student's answer is irrelevant to the question or context, as no actual answer was provided."
+      }
+    },
+    {
+      "id": "5309a914-ee96-44df-bdb5-51911022ec68",
+      "exam_id": "9dcd21cc-39d4-4ffa-9e5d-d534e79441a2",
+      "student_id": "STU-003",
+      "student_name": "Barath",
+      "file_path": "uploads/9dcd21cc-39d4-4ffa-9e5d-d534e79441a2_STU-003_English - Periodic Test - Term 1 - Answer Sheet.pdf",
+      "submitted_at": "2026-02-18 00:28:53.557294",
+      "status": "graded",
+      "result": {
+        "total_score": 4.0,
+        "max_score": 10.0,
+        "question_feedback": [
+          {
+            "question_id": "Vidya Mandir Senior ...",
+            "score": 4.0,
+            "max_marks": 10.0,
+            "feedback_text": "The student's answer is mostly incomprehensible due to numerous spelling and grammatical errors. However, some attempts to address the questions can be seen, such as mentioning Dr. Dunbar and the concept of the 'voice of the wind'.",
+            "missing_concepts": [
+              "Clear and coherent writing",
+              "Proper grammar and spelling",
+              "Direct answers to the questions"
+            ],
+            "improvement_suggestion": "To improve, the student should focus on writing clearly and correctly, ensuring that their answers directly address the questions asked, and demonstrating a better understanding of the subject matter."
+          }
+        ],
+        "overall_feedback": "The student's answer is mostly incomprehensible due to numerous spelling and grammatical errors. However, some attempts to address the questions can be seen, such as mentioning Dr. Dunbar and the concept of the 'voice of the wind'."
+      }
+    }
+  ],
+  "users": []
+}
